@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box" id="register">
+        <h2>Register</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="register()">Register</button>
+
+        <p id="msg"></p>
+
+        <p>Already registered?
+            <a href="#" onclick="showLogin()">Login</a>
+        </p>
+    </div>
+
+    <div class="box" id="login" style="display:none;">
+        <h2>Login</h2>
+
+        <input type="text" id="loginUser" placeholder="Username">
+        <input type="password" id="loginPass" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="loginMsg"></p>
+    </div>
+
+    <div class="box" id="home" style="display:none;">
+        <h2>Welcome To!</h2>
+        <h3>Login Authentication System</h3>
+        <p>Login Successful</p>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
